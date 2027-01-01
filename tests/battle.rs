@@ -11,10 +11,7 @@ fn world_bandit_yields_key_world_value_bandit() {
 /// A JSON object refuses.
 #[test]
 fn json_object_refuses() {
-    assert_eq!(
-        parse_line("{\"world\": \"bandit\"}"),
-        Err(ParseError::Json)
-    );
+    assert_eq!(parse_line("{\"world\": \"bandit\"}"), Err(ParseError::Json));
     assert_eq!(
         parse_stdout("{\n  \"world\": \"bandit\"\n}\n"),
         Err(ParseError::Json)
