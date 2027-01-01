@@ -1,0 +1,21 @@
+[package]
+name = "key-lines"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Parse dianoia first-space stdout lines and refuse JSON."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/key-lines"
+homepage = "https://github.com/SuperInstance/key-lines"
+keywords = ["dianoia", "stdout", "keys"]
+categories = ["parser-implementations"]
+
+[lib]
+name = "key_lines"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
